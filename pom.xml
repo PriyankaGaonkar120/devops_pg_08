@@ -33,7 +33,7 @@
 			  <configuration>
 				  <archive>
 					  <manifest>
-						  <mainClass>com.p08.p08.App</mainClass>
+						  <mainClass>com.maven.p08.App</mainClass>
 					  </manifest>
 				  </archive>
 			  </configuration>
